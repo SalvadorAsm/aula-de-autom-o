@@ -1,1 +1,3 @@
-# aula-de-autom-o
+// db.js
+require("dotenv").config();
+const mongoose = require("mongoose")
